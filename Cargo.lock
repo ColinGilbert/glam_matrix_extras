@@ -82,7 +82,7 @@ dependencies = [
  "downcast-rs",
  "erased-serde",
  "foldhash",
- "glam 0.33.12",
+ "glam",
  "indexmap",
  "inventory",
  "serde",
@@ -272,15 +272,6 @@ version = "0.33.12"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "37bfe73dc8ec21f54d181e5a60554327ec3f1c600c455a75ccbfc65d2106a6c4"
 dependencies = [
- "serde_core",
-]
-
-[[package]]
-name = "glam"
-version = "0.34.3"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "627003914c6057c9c8f0832ee4f870b5a4f599d0cfa83f4072675114860cd0ff"
-dependencies = [
  "approx",
  "libm",
  "serde_core",
@@ -292,7 +283,7 @@ version = "0.5.0-dev"
 dependencies = [
  "approx",
  "bevy_reflect",
- "glam 0.34.3",
+ "glam",
  "glam_matrix_extras",
  "libm",
  "rand",
